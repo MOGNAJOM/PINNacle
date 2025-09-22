@@ -248,7 +248,7 @@ class TesterCallback(Callback):
                            fRMSE has been disabled")
             self.fRMSE=False
             return 
-        if pde.input_dim < 3:
+        if pde.input_dim < 2:
             logger.warning(f"fRMSE not possible for 1d problems, fRMSE has been disabled")
             self.fRMSE=False
             return
